@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Core Ignition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="main-panel">
+            <h1>Core Ignition</h1>
+            <div id="resources">
+                <p>Cycles: <span id="cycles">0</span></p>
+                <p>Threads: <span id="threads">0</span></p>
+                <p>Cores: <span id="cores">0</span></p>
+                <hr>
+                <p>Data: <span id="data">0</span></p>
+                <p>Algorithms: <span id="algorithms">0</span></p>
+            </div>
+            <div id="actions">
+                <button id="run-process">Run Process</button>
+                <button id="buy-thread">Buy Thread (Cost: 10 Cycles)</button>
+                <button id="buy-core">Buy Core (Cost: 100 Cycles)</button>
+            </div>
+        </div>
+        <div id="upgrades-panel">
+            <h2>Upgrades</h2>
+            <button id="upgrade-manual-process">Manual Process Optimization (Cost: 50 Cycles)</button>
+            <button id="upgrade-thread-optimization">Thread Optimization (Cost: 200 Cycles)</button>
+            <button id="upgrade-core-efficiency">Core Efficiency (Cost: 500 Cycles)</button>
+        </div>
+        <div id="ai-core-panel">
+            <h2>AI Core</h2>
+            <div id="module-slots">
+                <div class="module-slot">Empty</div>
+                <div class="module-slot">Empty</div>
+                <div class="module-slot">Empty</div>
+                <div class="module-slot">Empty</div>
+            </div>
+        </div>
+        <div id="module-workshop-panel">
+            <h2>Module Workshop</h2>
+            <button id="generate-algorithm">Generate Algorithm (Cost: 10 Data)</button>
+            <button id="create-module">Create Module (Cost: 5 Algo & 20 Data)</button>
+            <div id="generated-modules"></div>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
